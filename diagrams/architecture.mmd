@@ -1,0 +1,9 @@
+flowchart TB
+    User[Perangkat pengguna] --> NetBird[NetBird overlay network]
+    User --> Pihole[Pihole DNS]
+    Pihole --> Proxmox[Proxmox VE host]
+    Proxmox --> Pulse[Pulse monitoring]
+    Proxmox --> Cockpit[Cockpit management]
+    Proxmox --> Dokploy[Dokploy deployment]
+    Proxmox --> MariaDB[(MariaDB)]
+    Proxmox --> Storage[(Btrfs storage)]

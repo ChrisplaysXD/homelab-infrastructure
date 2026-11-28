@@ -1,0 +1,20 @@
+# Secret files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Runtime data
+*.db
+*.sqlite
+*.log
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
